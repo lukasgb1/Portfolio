@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Lag_1" data-name="Lag 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 378.62 512.26">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 332.83px;
+      }
+
+      .cls-1, .cls-2 {
+        font-family: MyriadPro-Regular, 'Myriad Pro';
+      }
+
+      .cls-2 {
+        font-size: 332.83px;
+      }
+    </style>
+  </defs>
+  <text class="cls-1" transform="translate(97.07 278.58) scale(1.28 1)"><tspan x="0" y="0">L</tspan></text>
+  <text class="cls-2" transform="translate(0 429.06)"><tspan x="0" y="0">G</tspan></text>
+  <text class="cls-2" transform="translate(196.91 427.06)"><tspan x="0" y="0">B</tspan></text>
+</svg>

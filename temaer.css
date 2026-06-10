@@ -1,0 +1,177 @@
+@import url("https://fonts.googleapis.com/css2?family=Boldonse&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Boldonse&display=swap");
+
+.tematekst {
+  font-family: "Averia Serif Libre", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #000000;
+  background-color: #0565dc;
+  border: #000000 solid 1px;
+}
+
+/******* tema 1 accordion *******/
+
+.accordion {
+  background-color: #ffdb08;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+.active,
+.accordion:hover {
+  background-color: #ccc;
+}
+
+.panel {
+  padding: 0 18px;
+  display: none;
+  background-color: white;
+}
+
+/******* tema 2 accordion *******/
+.accordion2 {
+  background-color: #ffdb08;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+.active,
+.accordion2:hover {
+  background-color: #ccc;
+}
+
+.panel2 {
+  padding: 0 18px;
+  display: none;
+  background-color: white;
+}
+
+/******* tema 3 accordion *******/
+.accordion3 {
+  background-color: #ffdb08;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+.active,
+.accordion3:hover {
+  background-color: #ccc;
+}
+
+.panel3 {
+  padding: 0 18px;
+  display: none;
+  background-color: white;
+}
+/******* tema 4 accordion *******/
+.accordion4 {
+  background-color: #ffdb08;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+.active,
+.accordion4:hover {
+  background-color: #ccc;
+}
+
+.panel4 {
+  padding: 0 18px;
+  display: none;
+  background-color: white;
+}
+/******* tema 5 accordion *******/
+.accordion5 {
+  background-color: #ffdb08;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+.active,
+.accordion5:hover {
+  background-color: #ccc;
+}
+
+.panel5 {
+  padding: 0 18px;
+  display: none;
+  background-color: white;
+}
+
+@media screen and (max-width: 800px) {
+  .grid_1 {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin: 30px;
+  }
+  .temagrid1 {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin: 30px;
+  }
+  h1 {
+    font-family: "Boldonse", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: #000000;
+    font-size: 500%;
+  }
+}
+@media screen and (min-width: 1000px) {
+  .grid_1 {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin: 25px;
+    padding: 25px;
+  }
+  .temagrid1 {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin: 30px;
+  }
+
+  h1 {
+    font-family: "Boldonse", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: #000000;
+    font-size: 500%;
+    align-self: center;
+  }
+}

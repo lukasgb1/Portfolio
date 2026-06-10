@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Boldonse&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Boldonse&display=swap");
+
+.migtekst {
+  font-family: "Averia Serif Libre", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #000000;
+  background-color: #0565dc;
+  border: #000000 solid 1px;
+}
+
+@media screen and (max-width: 800px) {
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin: 30px;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 25px;
+  }
+}
